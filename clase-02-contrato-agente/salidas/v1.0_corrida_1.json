@@ -1,0 +1,122 @@
+{
+"meta": {
+"entidad": "Havanna Holding S.A.",
+"periodo_actual": "Ejercicio finalizado el 31.12.2024",
+"periodo_comparativo": "Ejercicio finalizado el 31.12.2023",
+"estado_analizado": "estado_de_resultados",
+"moneda": "ARS",
+"base_de_medicion": "reexpresada",
+"total_de_referencia": 117920583912.00
+},
+"hallazgos": [
+{
+"id": "H-01",
+"linea": "Ingresos por ventas",
+"monto_actual": 117920583912.00,
+"monto_comparativo": 96762130513.00,
+"delta_absoluto": 21158453399.00,
+"delta_pct": 21.87,
+"tipo_hallazgo": "variacion_material",
+"severidad": "media",
+"causa_declarada": null,
+"pregunta_al_preparador": "¿Qué proporción del incremento de 21158453399.00 en moneda homogénea corresponde a volumen, a mix de canales y a recomposición de precios por encima del IPC, y qué parte proviene de la operación en España mencionada en la Nota 33?"
+},
+{
+"id": "H-02",
+"linea": "Costo de ventas",
+"monto_actual": -52906549749.00,
+"monto_comparativo": -39105019333.00,
+"delta_absoluto": -13801530416.00,
+"delta_pct": -35.29,
+"tipo_hallazgo": "variacion_material",
+"severidad": "alta",
+"causa_declarada": null,
+"pregunta_al_preparador": "El costo de ventas creció 35.29% mientras los ingresos crecieron 21.87% en la misma base reexpresada: ¿qué componentes del costo explican la diferencia (materia prima importada, mano de obra, absorción de costos fijos) y cómo se determinó el ajuste por inflación de las existencias y su costo de venta bajo NIC 29?"
+},
+{
+"id": "H-03",
+"linea": "Resultado antes del impuesto a las ganancias",
+"monto_actual": 23005740438.00,
+"monto_comparativo": 28301464675.00,
+"delta_absoluto": -5295724237.00,
+"delta_pct": -18.71,
+"tipo_hallazgo": "variacion_material",
+"severidad": "media",
+"causa_declarada": null,
+"pregunta_al_preparador": "La ganancia operativa aumentó 1451565158.00 y el resultado antes de impuesto disminuyó 5295724237.00: ¿puede el preparador conciliar la caída indicando el aporte de cada componente financiero (costos financieros, ingresos financieros y RECPAM) al puente entre ambos subtotales?"
+},
+{
+"id": "H-04",
+"linea": "Costos financieros",
+"monto_actual": -13080971687.00,
+"monto_comparativo": -8539010065.00,
+"delta_absoluto": -4541961622.00,
+"delta_pct": -53.19,
+"tipo_hallazgo": "variacion_material",
+"severidad": "alta",
+"causa_declarada": null,
+"pregunta_al_preparador": "La Nota 9 muestra que 'Valor presente e intereses perdidos por arrendamientos' pasó de 13130374.00 a 3222366313.00 y la Nota 25 informa que el saldo neto de préstamos pasó de 8869995736.00 a 22918412865.00: ¿puede desagregarse el incremento de 4541961622.00 entre carga por arrendamientos NIIF 16, intereses de préstamos y diferencias de cambio, e indicarse si algún componente fue capitalizado?"
+},
+{
+"id": "H-05",
+"linea": "Gastos de distribución y comercialización",
+"monto_actual": -29455775175.00,
+"monto_comparativo": -25202301623.00,
+"delta_absoluto": -4253473552.00,
+"delta_pct": -16.88,
+"tipo_hallazgo": "variacion_material",
+"severidad": "media",
+"causa_declarada": null,
+"pregunta_al_preparador": "¿Qué parte del incremento de 4253473552.00 corresponde a conceptos no recurrentes vinculados a la apertura del predio en Europa referida en la Nota 33 y qué parte a estructura permanente de distribución y comercialización?"
+},
+{
+"id": "H-06",
+"linea": "Resultado del ejercicio",
+"monto_actual": 13496780077.00,
+"monto_comparativo": 16385163598.00,
+"delta_absoluto": -2888383521.00,
+"delta_pct": -17.63,
+"tipo_hallazgo": "variacion_material",
+"severidad": "media",
+"causa_declarada": null,
+"pregunta_al_preparador": "¿Puede el preparador presentar el puente entre el resultado de 16385163598.00 y el de 13496780077.00 identificando los conceptos recurrentes y no recurrentes que explican la disminución de 2888383521.00?"
+},
+{
+"id": "H-07",
+"linea": "Impuesto a las ganancias",
+"monto_actual": -9508960361.00,
+"monto_comparativo": -11916301077.00,
+"delta_absoluto": 2407340716.00,
+"delta_pct": 20.20,
+"tipo_hallazgo": "variacion_material",
+"severidad": "media",
+"causa_declarada": null,
+"pregunta_al_preparador": "¿Cuál es la conciliación entre la tasa legal y la tasa efectiva de ambos ejercicios, y qué incidencia tuvieron el ajuste por inflación impositivo y los movimientos de impuesto diferido en la disminución del cargo de 2407340716.00?"
+},
+{
+"id": "H-08",
+"linea": "Ingresos financieros",
+"monto_actual": 3119985022.00,
+"monto_comparativo": 5510893553.00,
+"delta_absoluto": -2390908531.00,
+"delta_pct": -43.39,
+"tipo_hallazgo": "variacion_material",
+"severidad": "media",
+"causa_declarada": null,
+"pregunta_al_preparador": "¿Qué composición tienen los ingresos financieros de cada ejercicio (intereses, resultados por instrumentos financieros, diferencias de cambio) y qué cambio en la política de colocación de excedentes o en el nivel de activos financieros explica la disminución de 2390908531.00?"
+}
+],
+"lineas_sin_hallazgo": [
+"Ganancia bruta",
+"Gastos administrativos",
+"Otros ingresos y otros egresos",
+"Ganancia operativa",
+"Resultado por posición monetaria neta"
+],
+"resumen": {
+"lineas_revisadas": 13,
+"cantidad_hallazgos": 8,
+"severidad_maxima": "alta",
+"hallazgos_omitidos": 0
+}
+}

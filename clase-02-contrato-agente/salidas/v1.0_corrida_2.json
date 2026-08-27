@@ -1,0 +1,136 @@
+{
+"meta": {
+"entidad": "Havanna Holding S.A.",
+"periodo_actual": "Al 31.12.2024",
+"periodo_comparativo": "Al 31.12.2023",
+"estado_analizado": "situacion_patrimonial",
+"moneda": "ARS",
+"base_de_medicion": "reexpresada",
+"total_de_referencia": 101463653456.00
+},
+"hallazgos": [
+{
+"id": "H-01",
+"linea": "Total del Pasivo",
+"monto_actual": 57068862595.00,
+"monto_comparativo": 35874918187.00,
+"delta_absoluto": 21193944408.00,
+"delta_pct": 59.08,
+"tipo_hallazgo": "variacion_material",
+"severidad": "alta",
+"causa_declarada": null,
+"pregunta_al_preparador": "¿Cómo se descompone el incremento de 21193944408.00 del pasivo total entre nueva deuda financiera, pasivos operativos y reclasificaciones de partidas preexistentes, y qué porción está asociada a operaciones no recurrentes del ejercicio?"
+},
+{
+"id": "H-02",
+"linea": "Total del Activo",
+"monto_actual": 101463653456.00,
+"monto_comparativo": 85478182783.00,
+"delta_absoluto": 15985470673.00,
+"delta_pct": 18.70,
+"tipo_hallazgo": "variacion_material",
+"severidad": "media",
+"causa_declarada": null,
+"pregunta_al_preparador": "¿Qué proporción del incremento de 15985470673.00 del activo total corresponde a incorporaciones reales de activos y qué proporción al efecto de reexpresión y a revalúos o ajustes de medición de rubros no monetarios?"
+},
+{
+"id": "H-03",
+"linea": "Total del Pasivo corriente",
+"monto_actual": 42246288319.00,
+"monto_comparativo": 26307751369.00,
+"delta_absoluto": 15938536950.00,
+"delta_pct": 60.58,
+"tipo_hallazgo": "variacion_material",
+"severidad": "alta",
+"causa_declarada": null,
+"pregunta_al_preparador": "¿Existieron reclasificaciones de pasivo no corriente a corriente durante el ejercicio y cuál es el cronograma de vencimientos de los 42246288319.00 de pasivo corriente frente a los 36326415636.00 de activo corriente?"
+},
+{
+"id": "H-04",
+"linea": "Total del Activo corriente",
+"monto_actual": 36326415636.00,
+"monto_comparativo": 25677875757.00,
+"delta_absoluto": 10648539879.00,
+"delta_pct": 41.47,
+"tipo_hallazgo": "variacion_material",
+"severidad": "media",
+"causa_declarada": null,
+"pregunta_al_preparador": "¿Qué porción del incremento de 10648539879.00 del activo corriente es realizable dentro de los plazos de vencimiento del pasivo corriente y qué criterios de medición se aplicaron a inventarios y créditos por ventas al cierre?"
+},
+{
+"id": "H-05",
+"linea": "Préstamos corrientes",
+"monto_actual": 18418412865.00,
+"monto_comparativo": 7776944250.00,
+"delta_absoluto": 10641468615.00,
+"delta_pct": 136.83,
+"tipo_hallazgo": "variacion_material",
+"severidad": "alta",
+"causa_declarada": null,
+"pregunta_al_preparador": "¿Cuál es el detalle por instrumento, moneda, tasa y vencimiento de los 18418412865.00 de préstamos corrientes, cuánto de ese saldo proviene de reclasificación de deuda no corriente y qué líneas de refinanciación se encuentran acordadas al momento de emisión?"
+},
+{
+"id": "H-06",
+"linea": "Propiedades, planta y equipos",
+"monto_actual": 37723909071.00,
+"monto_comparativo": 31706159414.00,
+"delta_absoluto": 6017749657.00,
+"delta_pct": 18.98,
+"tipo_hallazgo": "variacion_material",
+"severidad": "media",
+"causa_declarada": null,
+"pregunta_al_preparador": "¿Cómo se abre el incremento de 6017749657.00 entre altas del ejercicio, revalúos o ajuste por inflación, bajas y depreciaciones acumuladas, y se realizó prueba de deterioro sobre el rubro al 31.12.2024?"
+},
+{
+"id": "H-07",
+"linea": "Total del Pasivo no corriente",
+"monto_actual": 14822574276.00,
+"monto_comparativo": 9567166818.00,
+"delta_absoluto": 5255407458.00,
+"delta_pct": 54.93,
+"tipo_hallazgo": "variacion_material",
+"severidad": "media",
+"causa_declarada": null,
+"pregunta_al_preparador": "¿Qué operaciones originaron el incremento de 5255407458.00, considerando que el pasivo por impuesto diferido disminuyó en el período, y cuáles son las condiciones contractuales de los nuevos pasivos no corrientes incorporados?"
+},
+{
+"id": "H-08",
+"linea": "Créditos por ventas",
+"monto_actual": 14832007984.00,
+"monto_comparativo": 10258380174.00,
+"delta_absoluto": 4573627810.00,
+"delta_pct": 44.58,
+"tipo_hallazgo": "variacion_material",
+"severidad": "alta",
+"causa_declarada": null,
+"pregunta_al_preparador": "¿Cuál es la apertura por antigüedad de los créditos por ventas al cierre, cómo evolucionó la previsión por incobrabilidad y qué explica que el rubro crezca por encima del crecimiento del activo total?"
+}
+],
+"lineas_sin_hallazgo": [
+"Valor llave",
+"Activos intangibles",
+"Inversiones no corrientes",
+"Otros créditos no corrientes",
+"Total del Activo no corriente",
+"Inventarios",
+"Otros créditos corrientes",
+"Inversiones corrientes",
+"Efectivo y equivalentes de efectivo",
+"Total Patrimonio",
+"Préstamos no corrientes",
+"Provisiones y otros cargos",
+"Otros pasivos no corrientes",
+"Pasivo por impuesto a las ganancias diferido, neto",
+"Otros pasivos corrientes",
+"Deudas fiscales",
+"Pasivo por impuesto a las ganancias corriente",
+"Deudas sociales",
+"Cuentas por pagar"
+],
+"resumen": {
+"lineas_revisadas": 27,
+"cantidad_hallazgos": 8,
+"severidad_maxima": "alta",
+"hallazgos_omitidos": 5
+}
+}

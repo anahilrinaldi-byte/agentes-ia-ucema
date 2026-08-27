@@ -1,0 +1,123 @@
+{
+"meta": {
+"entidad": "Havanna Holding S.A.",
+"periodo_actual": "Ejercicio 2024",
+"periodo_comparativo": "Ejercicio 2023",
+"estado_analizado": "estado_de_resultados",
+"moneda": "ARS",
+"base_de_medicion": "no_declarada",
+"total_de_referencia": 117920583912.00
+},
+"hallazgos": [
+{
+"id": "H-01",
+"linea": "Todas las líneas (base de medición del set comparativo)",
+"monto_actual": 0.00,
+"monto_comparativo": 0.00,
+"delta_absoluto": 0.00,
+"delta_pct": null,
+"tipo_hallazgo": "supuesto_no_declarado",
+"severidad": "alta",
+"causa_declarada": null,
+"pregunta_al_preparador": "El input no declara si las cifras están en moneda nominal o reexpresadas en moneda homogénea (NIC 29 / RT 6). ¿En qué base están expresados ambos ejercicios y, si hay reexpresión, a qué fecha de cierre y con qué índice se reexpresó el comparativo? Todos los hallazgos siguientes quedan condicionados a esta aclaración."
+},
+{
+"id": "H-02",
+"linea": "Ingresos por ventas",
+"monto_actual": 117920583912.00,
+"monto_comparativo": 96762130513.00,
+"delta_absoluto": 21158453399.00,
+"delta_pct": 21.87,
+"tipo_hallazgo": "variacion_material",
+"severidad": "media",
+"causa_declarada": null,
+"pregunta_al_preparador": "¿Qué parte del incremento de 21158453399.00 corresponde a variación de volumen, a variación de precios y a incorporación de puntos de venta o canales nuevos? Solicitar apertura por segmento o canal."
+},
+{
+"id": "H-03",
+"linea": "Costo de ventas",
+"monto_actual": -52906549749.00,
+"monto_comparativo": -39105019333.00,
+"delta_absoluto": -13801530416.00,
+"delta_pct": 35.29,
+"tipo_hallazgo": "variacion_material",
+"severidad": "alta",
+"causa_declarada": null,
+"pregunta_al_preparador": "El costo de ventas aumenta 35.29% contra un aumento de ingresos de 21.87%. ¿Qué explica la diferencia de ritmo? Solicitar apertura por componente (materia prima, mano de obra, absorción de costos fijos) y confirmar si hubo cambio en el criterio de valuación de existencias o en la imputación de costos indirectos."
+},
+{
+"id": "H-04",
+"linea": "Resultado antes del impuesto a las ganancias",
+"monto_actual": 23005740438.00,
+"monto_comparativo": 28301464675.00,
+"delta_absoluto": -5295724237.00,
+"delta_pct": -18.71,
+"tipo_hallazgo": "variacion_material",
+"severidad": "media",
+"causa_declarada": null,
+"pregunta_al_preparador": "La ganancia operativa aumenta 1451565158.00 pero el resultado antes de impuestos cae 5295724237.00. ¿Puede el preparador conciliar la caída identificando el aporte de cada línea del resultado financiero y del resultado por posición monetaria neta?"
+},
+{
+"id": "H-05",
+"linea": "Costos financieros",
+"monto_actual": -13080971687.00,
+"monto_comparativo": -8539010065.00,
+"delta_absoluto": -4541961622.00,
+"delta_pct": 53.19,
+"tipo_hallazgo": "variacion_material",
+"severidad": "alta",
+"causa_declarada": null,
+"pregunta_al_preparador": "¿Qué proporción del aumento de 4541961622.00 corresponde a mayor stock de deuda, a mayor tasa nominal, a diferencias de cambio y a componentes financieros implícitos? Solicitar la apertura de la nota de resultados financieros y el detalle de endeudamiento al cierre de ambos ejercicios."
+},
+{
+"id": "H-06",
+"linea": "Gastos de distribución y comercialización",
+"monto_actual": -29455775175.00,
+"monto_comparativo": -25202301623.00,
+"delta_absoluto": -4253473552.00,
+"delta_pct": 16.88,
+"tipo_hallazgo": "variacion_material",
+"severidad": "media",
+"causa_declarada": null,
+"pregunta_al_preparador": "¿Qué componentes explican el incremento de 4253473552.00 y cuáles son de naturaleza no recurrente? Confirmar además que no hubo reclasificación de conceptos entre esta línea, Costo de ventas y Gastos administrativos respecto del ejercicio comparativo."
+},
+{
+"id": "H-07",
+"linea": "Resultado del ejercicio",
+"monto_actual": 13496780077.00,
+"monto_comparativo": 16385163598.00,
+"delta_absoluto": -2888383521.00,
+"delta_pct": -17.63,
+"tipo_hallazgo": "variacion_material",
+"severidad": "media",
+"causa_declarada": null,
+"pregunta_al_preparador": "¿Puede el preparador entregar el puente de resultado 2023 a 2024 cuantificando el efecto de cada línea, distinguiendo los conceptos recurrentes de los que no lo son?"
+},
+{
+"id": "H-08",
+"linea": "Impuesto a las ganancias",
+"monto_actual": -9508960361.00,
+"monto_comparativo": -11916301077.00,
+"delta_absoluto": 2407340716.00,
+"delta_pct": -20.20,
+"tipo_hallazgo": "variacion_material",
+"severidad": "baja",
+"causa_declarada": null,
+"pregunta_al_preparador": "¿Cuál es la conciliación entre la tasa legal y la tasa efectiva de cada ejercicio, y qué participación tienen el impuesto diferido y el ajuste por inflación impositivo en la variación de 2407340716.00?"
+}
+],
+"lineas_sin_hallazgo": [
+"Ganancia bruta",
+"Gastos administrativos",
+"Otros ingresos y otros egresos",
+"Ganancia operativa",
+"Ingresos financieros",
+"Resultado por posición monetaria neta"
+],
+"resumen": {
+"lineas_revisadas": 13,
+"cantidad_hallazgos": 8,
+"severidad_maxima": "alta",
+"hallazgos_omitidos": 1
+}
+}
