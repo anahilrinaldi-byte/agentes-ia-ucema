@@ -1,0 +1,118 @@
+{
+"meta": {
+"entidad": "Havanna Holding S.A.",
+"periodo_actual": "Ejercicio finalizado el 31.12.2024",
+"periodo_comparativo": "Ejercicio finalizado el 31.12.2023",
+"estado_analizado": "estado_de_resultados",
+"moneda": "ARS",
+"base_de_medicion": "reexpresada",
+"total_de_referencia": 117920583912.00
+},
+"hallazgos": [
+{
+"id": "H-01",
+"linea": "Ingresos por ventas",
+"monto_actual": 117920583912.00,
+"monto_comparativo": 96762130513.00,
+"delta_absoluto": 21158453399.00,
+"delta_pct": 21.87,
+"tipo_hallazgo": "variacion_material",
+"severidad": "alta",
+"causa_declarada": null,
+"pregunta_al_preparador": "¿Qué proporción del incremento de 21158453399.00 en ingresos reexpresados corresponde a volumen y qué proporción a precio, y qué unidades de negocio o canales concentran la variación?"
+},
+{
+"id": "H-02",
+"linea": "Costo de ventas",
+"monto_actual": -52906549749.00,
+"monto_comparativo": -39105019333.00,
+"delta_absoluto": -13801530416.00,
+"delta_pct": -35.29,
+"tipo_hallazgo": "variacion_material",
+"severidad": "alta",
+"causa_declarada": null,
+"pregunta_al_preparador": "El costo de ventas aumentó 13801530416.00 mientras los ingresos aumentaron 21158453399.00. ¿Qué componentes (materia prima, mano de obra, absorción de estructura fabril) explican el cambio en la relación entre ambas líneas y cómo se aplicó la reexpresión sobre las existencias consumidas?"
+},
+{
+"id": "H-03",
+"linea": "Costos financieros",
+"monto_actual": -13080971687.00,
+"monto_comparativo": -8539010065.00,
+"delta_absoluto": -4541961622.00,
+"delta_pct": -53.19,
+"tipo_hallazgo": "variacion_material",
+"severidad": "media",
+"causa_declarada": null,
+"pregunta_al_preparador": "¿Qué apertura por concepto tiene el aumento de 4541961622.00 en costos financieros y qué porción corresponde a la línea 'Valor presente e intereses perdidos por arrendamientos' informada en Nota 9, que pasó de 13130374.00 a 3222366313.00?"
+},
+{
+"id": "H-04",
+"linea": "Gastos de distribución y comercialización",
+"monto_actual": -29455775175.00,
+"monto_comparativo": -25202301623.00,
+"delta_absoluto": -4253473552.00,
+"delta_pct": -16.88,
+"tipo_hallazgo": "variacion_material",
+"severidad": "media",
+"causa_declarada": null,
+"pregunta_al_preparador": "¿Qué conceptos componen el incremento de 4253473552.00 y cuáles son de naturaleza recurrente frente a erogaciones de única vez del ejercicio?"
+},
+{
+"id": "H-05",
+"linea": "Impuesto a las ganancias",
+"monto_actual": -9508960361.00,
+"monto_comparativo": -11916301077.00,
+"delta_absoluto": 2407340716.00,
+"delta_pct": 20.20,
+"tipo_hallazgo": "variacion_material",
+"severidad": "media",
+"causa_declarada": null,
+"pregunta_al_preparador": "El cargo por impuesto se redujo en 2407340716.00 mientras el resultado antes del impuesto se redujo en 5295724237.00. ¿Cuál es la conciliación entre el cargo contable y el impuesto determinado, y qué partidas diferidas o efectos del ajuste por inflación impositivo intervienen?"
+},
+{
+"id": "H-06",
+"linea": "Ingresos financieros",
+"monto_actual": 3119985022.00,
+"monto_comparativo": 5510893553.00,
+"delta_absoluto": -2390908531.00,
+"delta_pct": -43.38,
+"tipo_hallazgo": "variacion_material",
+"severidad": "media",
+"causa_declarada": null,
+"pregunta_al_preparador": "¿Qué conceptos explican la disminución de 2390908531.00 en ingresos financieros y cómo se compone la línea entre intereses ganados, diferencias de cambio y resultados por instrumentos financieros en cada ejercicio?"
+}
+],
+"subtotales_relevantes": [
+{
+"linea": "Resultado antes del impuesto a las ganancias",
+"monto_actual": 23005740438.00,
+"monto_comparativo": 28301464675.00,
+"delta_absoluto": -5295724237.00,
+"delta_pct": -18.71,
+"severidad": "media"
+},
+{
+"linea": "Resultado del ejercicio",
+"monto_actual": 13496780077.00,
+"monto_comparativo": 16385163598.00,
+"delta_absoluto": -2888383521.00,
+"delta_pct": -17.63,
+"severidad": "media"
+}
+],
+"lineas_omitidas_por_tope": [],
+"lineas_sin_hallazgo": [
+"Ganancia bruta",
+"Ganancia operativa",
+"Gastos administrativos",
+"Otros ingresos y otros egresos",
+"Resultado por posición monetaria neta"
+],
+"resumen": {
+"lineas_revisadas": 13,
+"cantidad_hallazgos": 6,
+"cantidad_subtotales_relevantes": 2,
+"cantidad_omitidas_por_tope": 0,
+"severidad_maxima": "alta"
+}
+}

@@ -1,0 +1,130 @@
+{
+"meta": {
+"entidad": "Havanna Holding S.A.",
+"periodo_actual": "Ejercicio 2024",
+"periodo_comparativo": "Ejercicio 2023",
+"estado_analizado": "estado_de_resultados",
+"moneda": "ARS",
+"base_de_medicion": "no_declarada",
+"total_de_referencia": 117920583912.00
+},
+"hallazgos": [
+{
+"id": "H-01",
+"linea": "Set completo",
+"monto_actual": null,
+"monto_comparativo": null,
+"delta_absoluto": null,
+"delta_pct": null,
+"tipo_hallazgo": "supuesto_no_declarado",
+"severidad": "alta",
+"causa_declarada": null,
+"pregunta_al_preparador": "El input no declara si las cifras están en moneda nominal o reexpresadas en moneda homogénea (NIC 29 / RT 6). ¿En qué base están expresadas ambas columnas y, si están reexpresadas, a qué fecha de cierre y con qué índice? Todas las variaciones informadas quedan condicionadas a esta aclaración."
+},
+{
+"id": "H-02",
+"linea": "Ingresos por ventas",
+"monto_actual": 117920583912.00,
+"monto_comparativo": 96762130513.00,
+"delta_absoluto": 21158453399.00,
+"delta_pct": 21.87,
+"tipo_hallazgo": "variacion_material",
+"severidad": "alta",
+"causa_declarada": null,
+"pregunta_al_preparador": "¿Qué porción del incremento de 21158453399.00 corresponde a volumen, a precio y a incorporación de nuevos puntos de venta o canales? ¿Hubo cambios en la política de reconocimiento de ingresos o en el tratamiento de descuentos y bonificaciones entre ambos ejercicios?"
+},
+{
+"id": "H-03",
+"linea": "Costo de ventas",
+"monto_actual": -52906549749.00,
+"monto_comparativo": -39105019333.00,
+"delta_absoluto": -13801530416.00,
+"delta_pct": -35.29,
+"tipo_hallazgo": "variacion_material",
+"severidad": "alta",
+"causa_declarada": null,
+"pregunta_al_preparador": "El costo de ventas creció 13801530416.00 en valor absoluto, por encima del crecimiento de los ingresos en términos relativos. ¿Qué componentes explican la diferencia (materia prima, mano de obra, costos indirectos, mermas) y hubo cambios en el método de valuación de inventarios o en la absorción de costos fijos respecto del ejercicio anterior?"
+},
+{
+"id": "H-04",
+"linea": "Costos financieros",
+"monto_actual": -13080971687.00,
+"monto_comparativo": -8539010065.00,
+"delta_absoluto": -4541961622.00,
+"delta_pct": -53.19,
+"tipo_hallazgo": "variacion_material",
+"severidad": "media",
+"causa_declarada": null,
+"pregunta_al_preparador": "¿Cuál es la apertura de los costos financieros entre intereses de deuda financiera, diferencias de cambio y otros conceptos? ¿Hubo variación en el stock promedio de deuda, en su composición por moneda o en la tasa aplicada que explique el incremento de 4541961622.00?"
+},
+{
+"id": "H-05",
+"linea": "Gastos de distribución y comercialización",
+"monto_actual": -29455775175.00,
+"monto_comparativo": -25202301623.00,
+"delta_absoluto": -4253473552.00,
+"delta_pct": -16.88,
+"tipo_hallazgo": "variacion_material",
+"severidad": "media",
+"causa_declarada": null,
+"pregunta_al_preparador": "¿Qué conceptos concentran el incremento de 4253473552.00 (fletes, publicidad, comisiones, estructura de locales)? ¿Se mantuvo el criterio de asignación entre gastos de distribución y comercialización y costo de ventas respecto del ejercicio comparativo?"
+},
+{
+"id": "H-06",
+"linea": "Impuesto a las ganancias",
+"monto_actual": -9508960361.00,
+"monto_comparativo": -11916301077.00,
+"delta_absoluto": 2407340716.00,
+"delta_pct": 20.20,
+"tipo_hallazgo": "variacion_material",
+"severidad": "media",
+"causa_declarada": null,
+"pregunta_al_preparador": "¿Cuál es la apertura entre impuesto corriente e impuesto diferido en cada ejercicio y cuál es la conciliación entre la tasa efectiva y la tasa legal? ¿Incidieron el ajuste por inflación impositivo o cambios en activos y pasivos por impuesto diferido?"
+},
+{
+"id": "H-07",
+"linea": "Ingresos financieros",
+"monto_actual": 3119985022.00,
+"monto_comparativo": 5510893553.00,
+"delta_absoluto": -2390908531.00,
+"delta_pct": -43.39,
+"tipo_hallazgo": "variacion_material",
+"severidad": "media",
+"causa_declarada": null,
+"pregunta_al_preparador": "¿Qué conceptos integran los ingresos financieros en cada ejercicio y qué explica la disminución de 2390908531.00? ¿Hubo cambio en el nivel de colocaciones, en los instrumentos utilizados o reclasificación de partidas hacia costos financieros u otros ingresos?"
+}
+],
+"subtotales_relevantes": [
+{
+"linea": "Resultado antes del impuesto a las ganancias",
+"monto_actual": 23005740438.00,
+"monto_comparativo": 28301464675.00,
+"delta_absoluto": -5295724237.00,
+"delta_pct": -18.71,
+"severidad": "media"
+},
+{
+"linea": "Resultado del ejercicio",
+"monto_actual": 13496780077.00,
+"monto_comparativo": 16385163598.00,
+"delta_absoluto": -2888383521.00,
+"delta_pct": -17.63,
+"severidad": "media"
+}
+],
+"lineas_omitidas_por_tope": [],
+"lineas_sin_hallazgo": [
+"Ganancia bruta",
+"Gastos administrativos",
+"Otros ingresos y otros egresos",
+"Ganancia operativa",
+"Resultado por posición monetaria neta"
+],
+"resumen": {
+"lineas_revisadas": 13,
+"cantidad_hallazgos": 7,
+"cantidad_subtotales_relevantes": 2,
+"cantidad_omitidas_por_tope": 0,
+"severidad_maxima": "alta"
+}
+}

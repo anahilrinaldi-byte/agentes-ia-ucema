@@ -1,0 +1,170 @@
+{
+"meta": {
+"entidad": "Havanna Holding S.A.",
+"periodo_actual": "Al 31.12.2024",
+"periodo_comparativo": "Al 31.12.2023",
+"estado_analizado": "situacion_patrimonial",
+"moneda": "ARS",
+"base_de_medicion": "reexpresada",
+"total_de_referencia": 101463653456.00
+},
+"hallazgos": [
+{
+"id": "H-01",
+"linea": "Préstamos corrientes",
+"monto_actual": 18418412865.00,
+"monto_comparativo": 7776944250.00,
+"delta_absoluto": 10641468615.00,
+"delta_pct": 136.83,
+"tipo_hallazgo": "variacion_material",
+"severidad": "alta",
+"causa_declarada": null,
+"pregunta_al_preparador": "¿Qué porción del incremento de 10641468615.00 corresponde a nueva deuda tomada en el ejercicio y qué porción a reclasificación desde préstamos no corrientes por vencimiento dentro de los doce meses? Solicitar apertura por instrumento, moneda, tasa y cronograma de vencimientos."
+},
+{
+"id": "H-02",
+"linea": "Propiedades, planta y equipos",
+"monto_actual": 37723909071.00,
+"monto_comparativo": 31706159414.00,
+"delta_absoluto": 6017749657.00,
+"delta_pct": 18.98,
+"tipo_hallazgo": "variacion_material",
+"severidad": "alta",
+"causa_declarada": null,
+"pregunta_al_preparador": "¿Cómo se descompone el aumento de 6017749657.00 entre altas del ejercicio, bajas, depreciación del período y efecto de reexpresión? Solicitar el cuadro de movimientos del anexo de bienes de uso."
+},
+{
+"id": "H-03",
+"linea": "Créditos por ventas",
+"monto_actual": 14832007984.00,
+"monto_comparativo": 10258380174.00,
+"delta_absoluto": 4573627810.00,
+"delta_pct": 44.58,
+"tipo_hallazgo": "variacion_material",
+"severidad": "media",
+"causa_declarada": null,
+"pregunta_al_preparador": "¿Cuál es la apertura por antigüedad del saldo al cierre y qué movimiento tuvo la previsión por incobrabilidad? ¿El aumento de 4573627810.00 responde a mayor volumen de operaciones o a extensión de los plazos de cobro?"
+},
+{
+"id": "H-04",
+"linea": "Inversiones corrientes",
+"monto_actual": 4189315281.00,
+"monto_comparativo": 626172386.00,
+"delta_absoluto": 3563142895.00,
+"delta_pct": 569.04,
+"tipo_hallazgo": "variacion_material",
+"severidad": "media",
+"causa_declarada": null,
+"pregunta_al_preparador": "¿En qué instrumentos se encuentran colocados los 4189315281.00 al cierre, con qué criterio de valuación y qué plazo de realización? ¿Existe vinculación entre esta colocación y la disminución de 1269797005.00 en Efectivo y equivalentes de efectivo?"
+},
+{
+"id": "H-05",
+"linea": "Préstamos no corrientes",
+"monto_actual": 4500000000.00,
+"monto_comparativo": 1093051486.00,
+"delta_absoluto": 3406948514.00,
+"delta_pct": 311.69,
+"tipo_hallazgo": "variacion_material",
+"severidad": "media",
+"causa_declarada": null,
+"pregunta_al_preparador": "¿Qué operaciones de financiamiento originaron el saldo de 4500000000.00 y cuál es su cronograma de vencimientos? Confirmar la afirmación de la Nota 25 respecto de la inexistencia de covenants sobre estos instrumentos."
+},
+{
+"id": "H-06",
+"linea": "Cuentas por pagar",
+"monto_actual": 10957888254.00,
+"monto_comparativo": 7578004883.00,
+"delta_absoluto": 3379883371.00,
+"delta_pct": 44.60,
+"tipo_hallazgo": "variacion_material",
+"severidad": "media",
+"causa_declarada": null,
+"pregunta_al_preparador": "¿El aumento de 3379883371.00 responde a mayor volumen de compras, a extensión de plazos con proveedores o a saldos con partes relacionadas? Solicitar apertura por antigüedad y por parte relacionada / tercero."
+},
+{
+"id": "H-07",
+"linea": "Inventarios",
+"monto_actual": 14232086743.00,
+"monto_comparativo": 11017883454.00,
+"delta_absoluto": 3214203289.00,
+"delta_pct": 29.17,
+"tipo_hallazgo": "variacion_material",
+"severidad": "media",
+"causa_declarada": null,
+"pregunta_al_preparador": "¿Qué parte del aumento de 3214203289.00 corresponde a mayores cantidades físicas y qué parte a valuación? Solicitar la apertura por categoría, la rotación del ejercicio y la previsión por obsolescencia o desvalorización al cierre."
+},
+{
+"id": "H-08",
+"linea": "Otros pasivos no corrientes",
+"monto_actual": 3568518043.00,
+"monto_comparativo": 1214473129.00,
+"delta_absoluto": 2354044914.00,
+"delta_pct": 193.83,
+"tipo_hallazgo": "variacion_material",
+"severidad": "media",
+"causa_declarada": null,
+"pregunta_al_preparador": "¿Qué conceptos integran el saldo de 3568518043.00 y cuál de ellos explica el aumento de 2354044914.00? Solicitar la nota de apertura y verificar si corresponde exponer alguno de esos conceptos en una línea propia."
+}
+],
+"subtotales_relevantes": [
+{
+"linea": "Total del Pasivo",
+"monto_actual": 57068862595.00,
+"monto_comparativo": 35874918187.00,
+"delta_absoluto": 21193944408.00,
+"delta_pct": 59.08,
+"severidad": "alta"
+},
+{
+"linea": "Total del Activo",
+"monto_actual": 101463653456.00,
+"monto_comparativo": 85478182783.00,
+"delta_absoluto": 15985470673.00,
+"delta_pct": 18.70,
+"severidad": "alta"
+},
+{
+"linea": "Total del Pasivo corriente",
+"monto_actual": 42246288319.00,
+"monto_comparativo": 26307751369.00,
+"delta_absoluto": 15938536950.00,
+"delta_pct": 60.58,
+"severidad": "alta"
+}
+],
+"lineas_omitidas_por_tope": [
+{
+"linea": "Total del Activo corriente",
+"delta_absoluto": 10648539879.00,
+"delta_pct": 41.47
+},
+{
+"linea": "Total del Pasivo no corriente",
+"delta_absoluto": 5255407458.00,
+"delta_pct": 54.93
+}
+],
+"lineas_sin_hallazgo": [
+"Valor llave",
+"Activos intangibles",
+"Inversiones no corrientes",
+"Otros créditos no corrientes",
+"Total del Activo no corriente",
+"Otros créditos corrientes",
+"Efectivo y equivalentes de efectivo",
+"Total Patrimonio",
+"Provisiones y otros cargos",
+"Pasivo por impuesto a las ganancias diferido, neto",
+"Otros pasivos corrientes",
+"Deudas fiscales",
+"Pasivo por impuesto a las ganancias corriente",
+"Deudas sociales"
+],
+"resumen": {
+"lineas_revisadas": 27,
+"cantidad_hallazgos": 8,
+"cantidad_subtotales_relevantes": 3,
+"cantidad_omitidas_por_tope": 2,
+"severidad_maxima": "alta"
+}
+}
